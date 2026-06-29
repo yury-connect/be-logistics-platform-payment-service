@@ -3,7 +3,6 @@
 
 ## 📦 `be-logistics-platform-payment-service` — Сервис платежей
 
-```markdown
 # Payment Service
 
 ## 📌 Назначение
